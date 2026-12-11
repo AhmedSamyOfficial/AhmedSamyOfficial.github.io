@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T18:45:34+00:00",
+  "generated_at": "2026-12-11T18:50:05+00:00",
   "projects": {
     "one-liar": {
       "name": "One Liar",
@@ -28,7 +28,7 @@
               "size_h": "91 B",
               "url": "https://github.com/AhmedSamyOfficial/nvda-addons/releases/download/v1.0.0/24-oneLiar-1.0.0.nvda-addon.sha256",
               "sha256": "7c94bffb22ddf05779eaf6387a16a8cbed0dbba35f8e4bb7a48e528d2bacd2c8",
-              "downloads": 0
+              "downloads": 1
             }
           ]
         },
