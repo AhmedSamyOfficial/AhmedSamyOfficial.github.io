@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Top Speed Arabic Enhanced v1.0.0</title>
+<meta name="description" content="Top Speed Arabic Enhanced v1.0.0">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">تخطَّ إلى المحتوى الرئيسي / Skip to main content</a>
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="../../index.html">أحمد سامي — Ahmed Samy</a>
+    <nav aria-label="التنقل الرئيسي / Main">
+      <ul>
+        <li><a href="../../index.html">الرئيسية / Home</a></li>
+        <li><a href="../../releases/index.html">الإصدارات / Releases</a></li>
+        <li><a href="https://github.com/AhmedSamyOfficial">GitHub</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<main id="main" class="wrap">
+<p class="crumbs"><a href="../../index.html">الرئيسية</a> ← <a href="../../projects/topspeed.html">Top Speed Arabic Enhanced</a> ← v1.0.0</p>
+<h1>Top Speed Arabic Enhanced v1.0.0</h1>
+<p class="meta">تاريخ الإصدار / Released: <time datetime="2026-12-09">2026-12-09</time>
+</p>
+<p><a class="btn" href="https://github.com/AhmedSamyOfficial/TopSpeed-Arabic-Enhanced/releases/download/v1.0.0/TopSpeed-Arabic-Enhanced-Windows.zip">تحميل Top Speed Arabic Enhanced v1.0.0</a></p>
+<h2 id="changes">إيه اللي اتغير / What changed</h2>
+<div class="changelog"><h3>Top Speed Arabic Enhanced 1.0.0 — Windows (32-bit)</h3>
+<p>The first build of this project that produces an executable. Until now every CI run failed before one was produced.</p>
+<h4>What you get</h4>
+<ul>
+<li><code>TopSpeed-Arabic-Enhanced-Windows.zip</code> — the game folder: <code>TopSpeed.exe</code> with its tracks, vehicles, sounds, effects, locales and manual.</li>
+<li>Unzip it anywhere and run <code>TopSpeed.exe</code>. Nothing to install.</li>
+</ul>
+<h4>What was broken and what changed</h4>
+<ul>
+<li>The workflow asked the June 2010 DirectX SDK for the <code>d3d8</code> headers. That SDK has not contained them for years, so the build failed at that step every single time. The build now fetches the DirectX 8.1 SDK at build time, verifies its SHA-256 before unpacking, and stages the headers and libraries for the build only. Nothing from the SDK is committed to this repository.</li>
+<li>The 2001 SDK ships an old <code>basetsd.h</code> that hid the current one and broke the modern <code>winnt.h</code>. It is dropped from the staged headers.</li>
+<li>The Direct3D interface version is pinned to 0x0800 so the current Windows SDK <code>d3d9types.h</code> stays out of the way of the DirectX 8 types.</li>
+<li>The Release configuration linked the debug D3DX8 library next to the release C runtime; it now links the release one.</li>
+<li>The legacy <code>libci.lib</code> request from an old object file is ignored.</li>
+<li><code>dxerr8.lib</code> cannot be linked into a modern build, so the two error helpers the game calls are implemented in <code>Utilities.cpp</code>.</li>
+<li>The 2001 <code>d3dx8.lib</code> and <code>dinput8.lib</code> objects carry no safe exception handler table, so the build turns <code>SAFESEH</code> off for the executable instead of letting the linker fail on it.</li>
+<li>The package step now fails when no executable is produced, instead of uploading an empty artifact.</li>
+</ul>
+<h4>Notes</h4>
+<ul>
+<li>Top Speed 3 is an audio game: it draws nothing. The game loop is input, sound and network, and the manual asks for a stereo soundcard and a headset or speakers rather than a graphics card. That is why the executable imports <code>dsound.dll</code>, <code>dinput8.dll</code>, <code>winmm.dll</code> and <code>ole32.dll</code> (the multiplayer layer talks to DirectPlay through COM) and never touches Direct3D.</li>
+<li>32-bit Windows build, and every DLL it imports is part of Windows itself, so there is nothing to install alongside it.</li>
+<li>The game code is unchanged: same racing, sound and multiplayer as the sources in this repository. What changed is the build, not the game.</li>
+<li>Based on Top Speed 3.0.4 by Playing in the Dark. The project is licensed under the GNU GPL v3; see <code>LICENSE</code>. The original authors keep the copyright on the original code.</li>
+<li>The Arabic localization work and this build come from this repository&#x27;s maintainers.</li>
+</ul></div>
+<h2 id="files">الملفات والبصمات / Files and checksums</h2>
+<div class="table-wrap" tabindex="0" role="region" aria-label="جدول ملفات الإصدار / Release files"><table><caption>ملفات الإصدار / Release files</caption><thead><tr><th scope="col">الملف / File</th><th scope="col">الحجم / Size</th><th scope="col">SHA-256</th><th scope="col">التحميل / Download</th></tr></thead><tbody><tr><td>TopSpeed-Arabic-Enhanced-Windows.zip</td><td>34.7 MB</td><td><span class="sha">8c339aee7321d24c09f42b57cd4f367d7556fc03f42a7fe4cb876de345e2d728</span></td><td><a class="btn" href="https://github.com/AhmedSamyOfficial/TopSpeed-Arabic-Enhanced/releases/download/v1.0.0/TopSpeed-Arabic-Enhanced-Windows.zip">تحميل Top Speed Arabic Enhanced v1.0.0 — TopSpeed-Arabic-Enhanced-Windows.zip</a></td></tr></tbody></table></div>
+<p class="meta">صفحة الإصدار على GitHub: <a href="https://github.com/AhmedSamyOfficial/TopSpeed-Arabic-Enhanced/releases/tag/v1.0.0">https://github.com/AhmedSamyOfficial/TopSpeed-Arabic-Enhanced/releases/tag/v1.0.0</a></p>
+
+</main>
+<footer class="site">
+  <div class="wrap">
+    <p>أحمد سامي — <a href="https://github.com/AhmedSamyOfficial">github.com/AhmedSamyOfficial</a>. هذه الصفحة تُولَّد آليًا من بيانات إصدارات GitHub.</p>
+  </div>
+</footer>
+</body>
+</html>

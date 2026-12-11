@@ -4,70 +4,60 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>أحمد سامي — Ahmed Samy</title>
-<style>
-  :root { color-scheme: light dark; --fg:#111; --bg:#fff; --muted:#555; --line:#e5e5e5; --accent:#0b5fff; }
-  @media (prefers-color-scheme: dark) { :root { --fg:#f2f2f2; --bg:#0d1117; --muted:#9aa4b2; --line:#232a33; --accent:#6ea8ff; } }
-  * { box-sizing: border-box; }
-  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.7 system-ui, "Segoe UI", Tahoma, sans-serif; }
-  main { max-width: 760px; margin: 0 auto; padding: 56px 24px 72px; }
-  header { display:flex; align-items:center; gap:16px; margin-bottom:28px; }
-  .avatar { width:64px; height:64px; border-radius:50%; background:var(--accent); color:#fff; display:grid; place-items:center; font-size:26px; font-weight:700; flex:0 0 auto; }
-  h1 { font-size:28px; margin:0; }
-  .sub { color:var(--muted); margin:2px 0 0; font-size:15px; }
-  p.lead { font-size:17px; margin:0 0 32px; }
-  h2 { font-size:18px; margin:36px 0 12px; padding-bottom:8px; border-bottom:1px solid var(--line); }
-  ul { list-style:none; padding:0; margin:0; }
-  li { padding:12px 0; border-bottom:1px solid var(--line); }
-  li:last-child { border-bottom:0; }
-  a { color:var(--accent); text-decoration:none; }
-  a:hover { text-decoration:underline; }
-  .name { font-weight:600; }
-  .desc { color:var(--muted); font-size:14px; display:block; }
-  footer { margin-top:48px; color:var(--muted); font-size:13px; }
-</style>
+<meta name="description" content="الواجهة التقنية لأحمد سامي: مشاريع مفتوحة وإصداراتها مع روابط تحميل وبصمات SHA-256.">
+<link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
-<main>
-  <header>
-    <div class="avatar" aria-hidden="true">أ</div>
-    <div>
-      <h1>أحمد سامي</h1>
-      <p class="sub">Ahmed Samy — Accessibility &amp; systems projects</p>
-    </div>
-  </header>
+<a class="skip" href="#main">تخطَّ إلى المحتوى الرئيسي / Skip to main content</a>
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="index.html">أحمد سامي — Ahmed Samy</a>
+    <nav aria-label="التنقل الرئيسي / Main">
+      <ul>
+        <li><a href="index.html">الرئيسية / Home</a></li>
+        <li><a href="releases/index.html">الإصدارات / Releases</a></li>
+        <li><a href="https://github.com/AhmedSamyOfficial">GitHub</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<main id="main" class="wrap">
+<h1>أحمد سامي — Ahmed Samy</h1>
+<p class="lede">أطوّر برامج موجّهة للمكفوفين وضعاف البصر، وقارئات شاشة، ولغات برمجة وأنظمة مكتوبة من الصفر. هذه الصفحة هي الواجهة التقنية لكل مشاريعي وإصداراتها.</p>
+<p lang="en" dir="ltr" class="lede">I build software for blind and low-vision users: screen readers, accessible games, and programming languages and systems written from scratch. This site is the technical index of my projects and their releases.</p>
+<nav aria-label="تصنيفات المشاريع / Project categories"><p><a href="#nvda">إضافات NVDA</a> · <a href="#android">تطبيقات أندرويد</a> · <a href="#lang">لغات وأدوات</a> · <a href="#audio">ألعاب ومشاريع صوتية</a> · <a href="#readers">قارئات الشاشة</a></p></nav>
+<h2 id="nvda">إضافات NVDA <span lang="en" dir="ltr" class="meta">/ NVDA add-ons</span></h2>
+<ul class="cards">
+<li class="card"><h3><a href="projects/one-liar.html">One Liar — One Liar</a></h3><p>لعبة استنتاج لقارئ NVDA <span class="tag">v1.0.0</span></p></li>
+<li class="card"><h3><a href="projects/mahdar.html">محضر (Mahdar) — Mahdar</a></h3><p>لعبة تحقيق منطقي لقارئ NVDA </p></li>
+<li class="card"><h3><a href="projects/arabic-toolkit.html">arabicToolkit — arabicToolkit</a></h3><p>إضافة NVDA للعربية <span class="tag">v0.1.1</span></p></li>
+</ul><h2 id="android">تطبيقات أندرويد <span lang="en" dir="ltr" class="meta">/ Android apps</span></h2>
+<ul class="cards">
+<li class="card"><h3><a href="projects/ofuq-al-iman.html">أفق الإيمان — Ofuq Al-Iman</a></h3><p>مواقيت وأذان لأندرويد وويندوز <span class="tag">مستودع خاص / private</span></p></li>
+<li class="card"><h3><a href="projects/accessible-games.html">ألعاب الطاولة المتاحة — Accessible board games</a></h3><p>ألعاب طاولة أندرويد متوافقة مع TalkBack <span class="tag">مستودع خاص / private</span></p></li>
+<li class="card"><h3><a href="projects/nny-education.html">NNY Education — NNY Education</a></h3><p>تطبيقات تعليمية لأندرويد وويندوز <span class="tag">مستودع خاص / private</span></p></li>
+</ul><h2 id="lang">لغات وأدوات <span lang="en" dir="ltr" class="meta">/ Languages &amp; tools</span></h2>
+<ul class="cards">
+<li class="card"><h3><a href="projects/flint.html">Flint — Flint</a></h3><p>لغة برمجة عربية-أولًا <span class="tag">مستودع خاص / private</span></p></li>
+<li class="card"><h3><a href="projects/kyvora.html">KYVORA — KYVORA</a></h3><p>نظام تشغيل ولغة أنظمة <span class="tag">مستودع خاص / private</span></p></li>
+</ul><h2 id="audio">ألعاب ومشاريع صوتية <span lang="en" dir="ltr" class="meta">/ Audio games</span></h2>
+<ul class="cards">
+<li class="card"><h3><a href="projects/echodrive.html">EchoDrive — EchoDrive</a></h3><p>محاكي قيادة صوتي للمكفوفين <span class="tag">v0.9.0</span></p></li>
+<li class="card"><h3><a href="projects/topspeed.html">Top Speed Arabic Enhanced — Top Speed Arabic Enhanced</a></h3><p>نسخة معرّبة من لعبة سباق صوتية <span class="tag">v1.0.0</span></p></li>
+<li class="card"><h3><a href="projects/republic-2030.html">Republic 2030 — Republic 2030</a></h3><p>لعبة استراتيجية صوتية متعددة المنصات <span class="tag">v1.0.0</span></p></li>
+</ul><h2 id="readers">قارئات الشاشة <span lang="en" dir="ltr" class="meta">/ Screen readers</span></h2>
+<ul class="cards">
+<li class="card"><h3><a href="projects/nvda-fork.html">NVDA (فرع أحمد سامي) — NVDA (Ahmed Samy&#x27;s fork)</a></h3><p>فرع من قارئ الشاشة NVDA <span class="tag">v0.1.1</span></p></li>
+<li class="card"><h3><a href="projects/talkback-fork.html">TalkBack (فرع أحمد سامي) — TalkBack (Ahmed Samy&#x27;s fork)</a></h3><p>فرع من قارئ الشاشة TalkBack </p></li>
+</ul>
+<h2 id="all-releases">كل الإصدارات <span lang="en" dir="ltr" class="meta">/ All releases</span></h2>
+<p><a class="btn secondary" href="releases/index.html">تصفّح كل الإصدارات / Browse all releases</a></p>
 
-  <p class="lead">مطوّر مصري. أعمل على برامج موجهة للمكفوفين وضعاف البصر، ولغات برمجة وأنظمة مكتوبة من الصفر.</p>
-
-  <h2>مشاريع عامة</h2>
-  <ul>
-    <li>
-      <a class="name" href="https://github.com/AhmedSamyOfficial/TopSpeed-Arabic-Enhanced">Top Speed Arabic Enhanced</a>
-      <span class="desc">نسخة معرّبة من لعبة السباق الصوتية Top Speed 3.0.4 لويندوز (GPLv3).</span>
-    </li>
-    <li>
-      <a class="name" href="https://github.com/AhmedSamyOfficial/echodrive">EchoDrive</a>
-      <span class="desc">محاكي قيادة native بـC++ موجّه للمكفوفين: واجهة نصية عالية التباين وصوت مكاني.</span>
-    </li>
-    <li>
-      <a class="name" href="https://github.com/AhmedSamyOfficial/Republic-2030">Republic 2030</a>
-      <span class="desc">لعبة استراتيجية ومحاكاة إدارة دولة، بأندرويد وويندوز وإضافة NVDA وحزمة Lua.</span>
-    </li>
-    <li>
-      <a class="name" href="https://github.com/AhmedSamyOfficial/TalkBack-by-Ahmed-Samy">TalkBack-by-Ahmed-Samy</a>
-      <span class="desc">فرع من TalkBack، قارئ الشاشة مفتوح المصدر لأندرويد من Google.</span>
-    </li>
-    <li>
-      <a class="name" href="https://github.com/AhmedSamyOfficial/NVDA-by-Ahmed-Samy">NVDA-by-Ahmed-Samy</a>
-      <span class="desc">فرع من NVDA، قارئ الشاشة مفتوح المصدر لويندوز.</span>
-    </li>
-  </ul>
-
-  <h2>تواصل</h2>
-  <ul>
-    <li><a href="https://github.com/AhmedSamyOfficial">github.com/AhmedSamyOfficial</a></li>
-  </ul>
-
-  <footer>© أحمد سامي</footer>
 </main>
+<footer class="site">
+  <div class="wrap">
+    <p>أحمد سامي — <a href="https://github.com/AhmedSamyOfficial">github.com/AhmedSamyOfficial</a>. هذه الصفحة تُولَّد آليًا من بيانات إصدارات GitHub.</p>
+  </div>
+</footer>
 </body>
 </html>

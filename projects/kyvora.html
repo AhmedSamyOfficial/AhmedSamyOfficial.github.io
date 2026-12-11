@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KYVORA — KYVORA</title>
+<meta name="description" content="نظام تشغيل ولغة أنظمة">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">تخطَّ إلى المحتوى الرئيسي / Skip to main content</a>
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="../index.html">أحمد سامي — Ahmed Samy</a>
+    <nav aria-label="التنقل الرئيسي / Main">
+      <ul>
+        <li><a href="../index.html">الرئيسية / Home</a></li>
+        <li><a href="../releases/index.html">الإصدارات / Releases</a></li>
+        <li><a href="https://github.com/AhmedSamyOfficial">GitHub</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<main id="main" class="wrap">
+<p class="crumbs"><a href="../index.html">الرئيسية</a> ← KYVORA</p>
+<h1>KYVORA — KYVORA</h1>
+<p class="lede">نظام تشغيل ولغة أنظمة <span lang="en" dir="ltr">/ An operating system and a systems language</span></p>
+
+<h2 id="what">إيه هو / What it is</h2>
+<p>مشروع نظام تشغيل متعدد المنصات مع لغة الأنظمة KYVRA: نواة Rust <code>no_std</code>، محمّل UEFI x86_64 كـStage 0، طرفية، نظام حزم KVP، وتطبيقات أساسية.</p>
+<p lang="en" dir="ltr">A multi-platform operating system project with the KYVRA systems language: a <code>no_std</code> Rust kernel, an x86_64 UEFI loader as Stage 0, a shell, the KVP package system, and core applications.</p>
+<h2 id="who">لمين / Who it is for</h2>
+<p>المهتمون بأنظمة التشغيل وتصميم اللغات.</p>
+<p lang="en" dir="ltr">People interested in operating systems and language design.</p>
+<h2 id="features">المميزات / Features</h2>
+<ul><li>نواة <code>no_std</code> ومحمّل UEFI x86_64.</li><li>مواصفات تفصيلية: نواة، سطح مكتب، تعاقدات، هجرة إلى KYVRA فقط.</li><li>اختبارات توافق (conformance) وأداة تحقق.</li></ul>
+<div lang="en" dir="ltr"><ul><li>A <code>no_std</code> kernel and an x86_64 UEFI loader.</li><li>Detailed specs: kernel, desktop, contracts, and the KYVRA-only transition.</li><li>Conformance tests and a verification tool.</li></ul></div>
+<h2 id="install">التثبيت / Install</h2>
+<p>المستودع خاص. البناء يحتاج Rust وهدف <code>x86_64-unknown-uefi</code> وQEMU وOVMF و<code>dosfstools</code> و<code>mtools</code>، ثم <code>KYVORA_PROFILE=prototype-bootstrap ./tools/build-iso.sh</code>.</p>
+<p lang="en" dir="ltr">The repository is private. Building needs Rust with the <code>x86_64-unknown-uefi</code> target, QEMU, OVMF, <code>dosfstools</code> and <code>mtools</code>, then <code>KYVORA_PROFILE=prototype-bootstrap ./tools/build-iso.sh</code>.</p>
+<h2 id="requirements">متطلبات التشغيل / Requirements</h2>
+<p>Rust + UEFI target + QEMU/OVMF. لا يوجد ISO منشور.</p>
+<p lang="en" dir="ltr">Rust with the UEFI target plus QEMU/OVMF. No published ISO.</p>
+<h2 id="status">الحالة / Status</h2>
+<p>Core Preview: النواة ما زالت في مرحلة مبكرة وليست نظامًا جاهزًا للتثبيت.</p>
+<p lang="en" dir="ltr">Core Preview: the kernel is still early and is not an installable system.</p>
+<p>المستودع خاص حاليًا، ولا توجد صفحات تحميل عامة لهذا المشروع. <span class="meta" lang="en" dir="ltr">/ The repository is private; there are no public download pages.</span></p>
+
+
+</main>
+<footer class="site">
+  <div class="wrap">
+    <p>أحمد سامي — <a href="https://github.com/AhmedSamyOfficial">github.com/AhmedSamyOfficial</a>. هذه الصفحة تُولَّد آليًا من بيانات إصدارات GitHub.</p>
+  </div>
+</footer>
+</body>
+</html>
