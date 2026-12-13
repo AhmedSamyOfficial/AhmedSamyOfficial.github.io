@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T10:07:02+00:00",
+  "generated_at": "2026-12-13T01:59:54+00:00",
   "projects": {
     "one-liar": {
       "name": "One Liar",
@@ -15,20 +15,20 @@
           "html_url": "https://github.com/AhmedSamyOfficial/nvda-addons/releases/tag/v1.0.0",
           "assets": [
             {
-              "name": "23-oneLiar-1.0.0.nvda-addon",
+              "name": "oneLiar-1.0.0.nvda-addon",
               "size": 123077,
               "size_h": "120.2 KB",
-              "url": "https://github.com/AhmedSamyOfficial/nvda-addons/releases/download/v1.0.0/23-oneLiar-1.0.0.nvda-addon",
+              "url": "https://github.com/AhmedSamyOfficial/nvda-addons/releases/download/v1.0.0/oneLiar-1.0.0.nvda-addon",
               "sha256": "b701b61cfc1cfd009496f4f9b414eddb9c9f1df134cc6a5024b44b90935b0dc5",
-              "downloads": 23
+              "downloads": 29
             },
             {
-              "name": "24-oneLiar-1.0.0.nvda-addon.sha256",
+              "name": "oneLiar-1.0.0.nvda-addon.sha256",
               "size": 91,
               "size_h": "91 B",
-              "url": "https://github.com/AhmedSamyOfficial/nvda-addons/releases/download/v1.0.0/24-oneLiar-1.0.0.nvda-addon.sha256",
+              "url": "https://github.com/AhmedSamyOfficial/nvda-addons/releases/download/v1.0.0/oneLiar-1.0.0.nvda-addon.sha256",
               "sha256": "7c94bffb22ddf05779eaf6387a16a8cbed0dbba35f8e4bb7a48e528d2bacd2c8",
-              "downloads": 1
+              "downloads": 2
             }
           ]
         },
@@ -41,20 +41,20 @@
           "html_url": "https://github.com/AhmedSamyOfficial/nvda-addons/releases/tag/ashVault-v0.3.0",
           "assets": [
             {
-              "name": "19-ashVault-0.3.0.nvda-addon",
+              "name": "ashVault-0.3.0.nvda-addon",
               "size": 119408,
               "size_h": "116.6 KB",
-              "url": "https://github.com/AhmedSamyOfficial/nvda-addons/releases/download/ashVault-v0.3.0/19-ashVault-0.3.0.nvda-addon",
+              "url": "https://github.com/AhmedSamyOfficial/nvda-addons/releases/download/ashVault-v0.3.0/ashVault-0.3.0.nvda-addon",
               "sha256": "71b66d32ba2219ee050565277d6af636fc2e79a65ef943ab17b66953506ced3e",
-              "downloads": 9
+              "downloads": 11
             },
             {
-              "name": "20-ashVault-0.3.0.nvda-addon.sha256",
+              "name": "ashVault-0.3.0.nvda-addon.sha256",
               "size": 92,
               "size_h": "92 B",
-              "url": "https://github.com/AhmedSamyOfficial/nvda-addons/releases/download/ashVault-v0.3.0/20-ashVault-0.3.0.nvda-addon.sha256",
+              "url": "https://github.com/AhmedSamyOfficial/nvda-addons/releases/download/ashVault-v0.3.0/ashVault-0.3.0.nvda-addon.sha256",
               "sha256": "a5b89189f64d4a594eabfa2c4d906bb1dd89f576924f848de763ac7215c6df1e",
-              "downloads": 1
+              "downloads": 2
             }
           ]
         }
