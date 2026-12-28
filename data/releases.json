@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T06:23:03+00:00",
+  "generated_at": "2026-12-28T17:45:39+00:00",
   "projects": {
     "one-liar": {
       "name": "One Liar",
@@ -272,7 +272,7 @@
               "size_h": "209.4 MB",
               "url": "https://github.com/AhmedSamyOfficial/Republic-2030/releases/download/v1.0.0/republic2030-standalone-0.2.0.nvda-addon",
               "sha256": "f76db78698c303d231952d77a1f2d1b03f411f031e769aa41ff21e7def4fbbee",
-              "downloads": 10
+              "downloads": 11
             },
             {
               "name": "republic2030-windows-source.zip",
